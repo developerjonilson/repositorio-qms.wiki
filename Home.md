@@ -13,3 +13,15 @@ Acesse a barra lateral para navegar pelas páginas da Wiki do QMS.
 ### Código fonte e outros artefatos
 [Repositório principal](https://github.com/jonilsondeveloper/repositorio-qms/)
 
+## Integrantes da StarTech 
+Membro | Usuário Git | Email
+---------------- | -------------------------------- | -------------------
+Jonilson         |                                  | jonilsondeveloper@gmail.com
+José Walison     |                                  | 
+Pedro Álisson    |                                  | 
+Carlos Henrique  |                                  | 
+Ermisson Bruno   |                                  | 
+Ademir           |                                  | 
+José Leilael     |                                  | 
+
+
