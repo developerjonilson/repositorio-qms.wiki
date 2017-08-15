@@ -16,7 +16,7 @@ Acesse a barra lateral para navegar pelas páginas da Wiki do QMS.
 ## Integrantes da StarTech 
 Membro | Usuário Git | Email
 ---------------- | -------------------------------- | -------------------
-Jonilson         |                                  | jonilsondeveloper@gmail.com
+Jonilson         | [@jonilsondeveloper](https://github.com/jonilsondeveloper)  | jonilsondeveloper@gmail.com
 José Walison     |                                  | 
 Pedro Álisson    |                                  | 
 Carlos Henrique  |                                  | 
