@@ -17,11 +17,13 @@ Acesse a barra lateral para navegar pelas páginas da Wiki do QMS.
 Membro | Usuário Git | Email
 ---------------- | -------------------------------- | -------------------
 Jonilson         | [@jonilsondeveloper](https://github.com/jonilsondeveloper)  | jonilsondeveloper@gmail.com
-José Walison     |                                  | 
+José Walison     | [@walisonmartins27] (https://github.com/walisonmartins27)   | walisonmartins27@gmail.com
 Pedro Álisson    |                                  | 
-Carlos Henrique  |                                  | 
-Ermisson Bruno   |                                  | 
+Carlos Henrique  | [@carlos-henrique28] (https://github.com/carlos-henrique28) | henrique.fac28@gmail.com
+Ermisson Bruno   | [@ermisson] (https://github.com/ermisson)   |brunoluna3@gmail.com
 Ademir           |                                  | 
 José Leilael     |                                  | 
 
+
+* 
 
