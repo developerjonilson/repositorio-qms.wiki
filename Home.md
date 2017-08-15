@@ -5,7 +5,7 @@ Aqui estão organizados todos os Artefatos e Planos para o projeto elaborados po
 Acesse a barra lateral para navegar pelas páginas da Wiki do QMS.
 
 ### Descrição do Projeto
-[README do repositório](https://github.com/jonilsondeveloper/repositorio-qms)
+[README do repositório](https://github.com/jonilsondeveloper/repositorio-qms/blob/master/README.md)
 
 ### Registros de controle de mudanças
 [Issues do repositório](https://github.com/jonilsondeveloper/repositorio-qms/issues)
