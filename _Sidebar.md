@@ -8,6 +8,13 @@
 
 ***
 
+## Engenharia de Requisitos e Arquitetura
+* ### Planejamento
+  * [Documento de Especificação dos Requisitos](#)
+  * [Documento de Arquitetura de Software](#)
+
+***
+
 ## Gerência de Configuração
 
 * ### Planejamento
@@ -17,13 +24,6 @@
   * [Verificação dos itens de Configuração de Software 1](#)
   * [Verificação dos itens de Configuração de Software 2](#)
   * [Verificação dos itens de Configuração de Software 3](#)
-
-***
-
-## Engenharia de Requisitos e Arquitetura
-* ### Planejamento
-  * [Documento de Especificação dos Requisitos](#)
-  * [Documento de Arquitetura de Software](#)
 
 ***
 
