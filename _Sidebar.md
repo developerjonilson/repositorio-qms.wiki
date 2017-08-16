@@ -1,3 +1,8 @@
+## Inicialização do Projeto
+* [Termo de Abertura  do Projeto](#)
+
+***
+
 ## Gerência do Projeto
 
 * ### Planejamento
