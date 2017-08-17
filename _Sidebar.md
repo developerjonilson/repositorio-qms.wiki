@@ -18,7 +18,7 @@
 ## Engenharia de Requisitos e Arquitetura
 * ### Planejamento
   * [Documento de Especificação dos Requisitos](https://github.com/jonilsondeveloper/repositorio-qms/wiki/Documento-de-Especifica%C3%A7%C3%A3o-dos-Requisitos)
-  * [Documento de Arquitetura de Software](https://github.com/jonilsondeveloper/repositorio-qms/wiki/Arquitetura-Software)
+  * [Documento de Arquitetura de Software](https://github.com/jonilsondeveloper/repositorio-qms/wiki/Documento-de-Arquitetura-do-Software)
 
 ***
 
