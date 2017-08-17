@@ -28,7 +28,7 @@
   * [Plano de Gerência de Configuração](https://github.com/jonilsondeveloper/repositorio-qms/wiki/Ger%C3%AAncia-de-Configura%C3%A7%C3%A3o)
 
 * ### Procedimentos
-  * [Verificação dos itens de Configuração de Software 1](#)
+  * [Verificação dos itens de Configuração de Software 1](https://github.com/jonilsondeveloper/repositorio-qms/wiki/Verifica%C3%A7%C3%A3o-dos-itens-de-Configura%C3%A7%C3%A3o-de-Software-1)
   * [Verificação dos itens de Configuração de Software 2](#)
   * [Verificação dos itens de Configuração de Software 3](#)
 
