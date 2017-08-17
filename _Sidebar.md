@@ -25,7 +25,7 @@
 ## Gerência de Configuração
 
 * ### Planejamento
-  * [Plano de Gerência de Configuração](#)
+  * [Plano de Gerência de Configuração](https://github.com/jonilsondeveloper/repositorio-qms/wiki/Ger%C3%AAncia-de-Configura%C3%A7%C3%A3o)
 
 * ### Procedimentos
   * [Verificação dos itens de Configuração de Software 1](#)
