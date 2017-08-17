@@ -135,13 +135,13 @@ utilizados na atualidade.
 
 ## 4. 2. Monitoramento e Controle do Projeto  
 
-* Gerenciamento de Requisitos
+* **Gerenciamento de Requisitos**
 
 Os requisitos desse sistema são capturados no Documento de Requisitos. As mudanças
 solicitadas nos requisitos são capturadas e aprovadas fase de controle de cada Sprint, para que dessa
 forma possa ser programada e planejada a próxima Sprint já as mudanças solicitadas.
 
-* Controle de Cronograma
+* **Controle de Cronograma**
 
 O gerente de projeto mantém uma programação mostrando a data esperada de cada marco. Os itens de
 linha na programação incluem partes do que é para ser realizado em cada sprint e é distribuído para os
@@ -150,23 +150,23 @@ gerente do projeto informações sobre o percentual de conclusão das tarefas qu
 mudanças na programação ficarão a cargo do cliente do projeto, que decidirão se algo deve ou não ser
 modificado.
 
-* Controle de Qualidade
+* **Controle de Qualidade**
 
 Será necessário que todos os produtos liberados sejam submetidos ao processo de revisão adequado. A revisão é necessária para assegurar que cada produto liberado seja de qualidade aceitável.
 
 Todos os defeitos encontrados durante a revisão que não forem corrigidos antes da liberação para integração deverão ser capturados como Solicitações de Mudança para que não sejam esquecidos. 
 
-* Relatórios e Métricas
+* **Relatórios e Métricas**
 
 Estimativas atualizadas de cronograma e relatórios sumários de métricas serão gerados no final de cada iteração.
 
 O valor atribuído às tarefas concluídas. É usado para refazer a estimativa da programação para o restante do projeto e/ou para identificar a necessidade de mudanças no escopo.
 
-* Gerenciamento de Riscos
+* **Gerenciamento de Riscos**
 
 Os riscos serão identificados na Fase de Iniciação. Os riscos do projeto serão avaliados pelo menos uma vez em cada iteração e documentados.
 
-* Gerenciamento de Configuração
+* **Gerenciamento de Configuração**
 
 Serão selecionadas ferramentas apropriadas que fornece um repositório controlado de versões dos artefatos do projeto.
 
