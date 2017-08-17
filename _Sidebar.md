@@ -6,7 +6,7 @@
 ## Gerência do Projeto
 
 * ### Planejamento
-  * [Plano do Projeto](#)
+  * [Plano do Projeto](https://github.com/jonilsondeveloper/repositorio-qms/wiki/Plano)
 
 * ### Procedimentos
   * [Relatório de Monitoramento 1](#)
