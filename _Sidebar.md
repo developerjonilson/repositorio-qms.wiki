@@ -8,7 +8,7 @@
 ## Gerência do Projeto
 
 * ### Planejamento
-  * [Plano do Projeto](https://github.com/jonilsondeveloper/repositorio-qms/wiki/Plano)
+  * [Plano do Projeto](https://github.com/jonilsondeveloper/repositorio-qms/wiki/Plano-do-Projeto)
 
 * ### Procedimentos
   * [Relatório de Monitoramento 1](https://github.com/jonilsondeveloper/repositorio-qms/wiki/Relat%C3%B3rio)
