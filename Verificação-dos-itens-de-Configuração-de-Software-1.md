@@ -1,0 +1,1 @@
+#Verificação itens de configuração software 1
