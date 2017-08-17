@@ -38,7 +38,7 @@ Serão envolvidos nesse projeto
 * Equipe da fábrica de software de software STARTECH;
 * Funcionários da secretária de Saúde do município de Milagres, Ceará;
 
-### 3. 3. Resumo dos Envolvidos
+### 3. 1. Resumo dos Envolvidos
 
 Nome | Descrição | responsabilidade
 ------------------|----------------------|--------------------
