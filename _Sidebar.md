@@ -1,5 +1,3 @@
-# Pedro Alisson por favor olha a droga no whatsapp: Colocar ai os nomes corretamente nas paginas igual os da barra lateral
-
 ## Inicialização do Projeto
 * [Termo de Abertura  do Projeto](https://github.com/jonilsondeveloper/repositorio-qms/wiki/Termo-de-Abertura-do-Projeto)
 
