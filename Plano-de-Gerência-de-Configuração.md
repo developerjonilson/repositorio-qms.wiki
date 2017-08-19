@@ -30,3 +30,17 @@ QMS
 O Plano de Gerência de Configuração do **QMS** apresenta todas as tarefas do Gerenciamento de Configuração e mudanças no projeto, para o controle das mudanças no decorrer das entregas das releases. Este documento Abrange toda a infra-estrutura utilizada nesse projeto.
 
 ### 1.1 Definições, Acrônimos e Abreviações
+
+### 1.2 Referências
+
+###### i. SANTOS, Gustavo Moraes dos et al. Template de Plano de Gerenciamento de Configuração. Disponível em: <http://github.com/gabrielaimeeg/DroidMetronome/wiki/TEMPLATE-Plano-de-Gerenciamento-de-Configuração>. Acesso em: 19 Ago. 2017.
+
+2. Gerenciamento de Configuração de Software
+--------------------------------------------
+### 2.1 Organização, Responsabilidades e Interfaces
+
+Gerente de Configuração (GC):
+* [Carlos Henrique Matias Barbosa](mailto:henrique.fac28@gmail.com) [**@carlos-henrique28**](https://github.com/carlos-henrique28)
+
+A gerência de configuração garante a consistência e a ligação de todas as atividades refentes ao projeto, prevenindo a inconsistência no desenvolvimento, assim o gerente de configuração é responsável pelo controle de todas as mudanças e disponibilizar corretamente a todos os envolvidos as versões e os itens de configuração do projeto (artefatos de software) para que sejam amenizadas falhas durante a evolução do desenvolvimento (auditoria das configurações).
+
