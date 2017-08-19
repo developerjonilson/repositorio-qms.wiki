@@ -1,6 +1,5 @@
 # Documento Referente a gerencia de configuração
 
-Termos    | Significados
 --------- | ------
 Arroz     | R$ 10
 Feijão    | R$ 8
