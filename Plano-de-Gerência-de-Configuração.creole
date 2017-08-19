@@ -1,7 +1,7 @@
 =QMS
 ==Índice Analítico
-*1. Introdução e Finalidade
-**1.1 Definições, Acrônimos e Abreviações
+*Introdução e Finalidade
+**[[1.1 Definições, Acrônimos e Abreviações|https://github.com/jonilsondeveloper/repositorio-qms/wiki/Plano-de-Ger%C3%AAncia-de-Configura#11-defini%C3%A7%C3%B5es-acr%C3%B4nimos-e-abrevia%C3%A7%C3%B5es]]
 **1.2 Referências
 *2. Gerenciamento de Configuração de Software
 **2.1 Organização, Responsabilidades e Interfaces
@@ -19,5 +19,3 @@
 ***3.3.2 Relatórios e Auditorias
 *4. Marcos
 *5. Treinamento e Recursos
-
-
