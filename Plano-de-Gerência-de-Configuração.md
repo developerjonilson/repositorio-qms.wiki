@@ -35,7 +35,7 @@ O Plano de Gerência de Configuração do **QMS** apresenta todas as tarefas do 
 
 ###### i. SANTOS, Gustavo Moraes dos et al. Template de Plano de Gerenciamento de Configuração. Disponível em: <http://github.com/gabrielaimeeg/DroidMetronome/wiki/TEMPLATE-Plano-de-Gerenciamento-de-Configuração>. Acesso em: 19 Ago. 2017.
 
-2. Gerenciamento de Configuração de Software
+# 2. Gerenciamento de Configuração de Software
 --------------------------------------------
 ### 2.1 Organização, Responsabilidades e Interfaces
 
@@ -43,4 +43,50 @@ Gerente de Configuração (GC):
 * [Carlos Henrique Matias Barbosa](mailto:henrique.fac28@gmail.com) [**@carlos-henrique28**](https://github.com/carlos-henrique28)
 
 A gerência de configuração garante a consistência e a ligação de todas as atividades refentes ao projeto, prevenindo a inconsistência no desenvolvimento, assim o gerente de configuração é responsável pelo controle de todas as mudanças e disponibilizar corretamente a todos os envolvidos as versões e os itens de configuração do projeto (artefatos de software) para que sejam amenizadas falhas durante a evolução do desenvolvimento (auditoria das configurações).
+
+#### Artefatos da Gerência de Configuração x Atividades da Gerência de Configuração
+
+As atividades da Gerência de Configuração estão definidas no MPS.BR nível F e são divididas em GCOs, que serão abrangidos e controlados nos artefatos gerados. Como o Scrum não contempla soluções nesta área explicitamente, adaptações foram feitas para que a gerência de configuração fosse implementada no processo.
+
+|                      Artefatos                       
+|------------------------------------------------------
+| Plano de Configuração                                
+| Repositório organizado para os Itens de Configuração                                             
+| Banco de dados de Requisições de Mudança (Issues)    
+| Termo de abertura do projeto
+| Documento de requisitos QMS
+| Plano do projeto QMS
+| Documento de arquitetura de software QMS
+
+### 2.2 Ferramentas, Ambiente e Infra-estrutura
+
+##### Ferramentas
+
+|Tipo                                 |Ferramenta                                         |Versão     |
+|-------------------------------------|---------------------------------------------------|-----------|
+|Sistema Operacional                  |[Elementary OS](https://elementary.io/pt_BR/)      |0.4.1      |
+|Controle de Versão                   |[GIT](http://git-scm.com)                          |2.4.2      |
+|Ambiente de Desenvolvimento (IDE)    |[Atom](https://atom.io/)                           |v1.19.2    |
+|Gerenciamento de Projetos            |[GitHub](https://github.com/)                      |           |
+|Editor de Texto                      |[GitHub Wiki](http://github.com)                   |           |
+|Editor de Diagramas                  |[Bizagi Modeler](https://www.bizagi.com/pt/produtos/bpm-suite/modeler)                        |           |
+|Controle de mudanças                 |[GitHub Issues](http://github.com)                 |           |
+|Comunicação                          |[Skype](https://www.skype.com/pt-br/)              | 4.3       ||
+
+##### Requisitos mínimos de Hardware do Ambiente de Desenvolvimento
+
+* Microprocessador celeron 1.4GHz
+* Memória RAM 4GB
+* Espaço livre em disco 16GB
+* Conexão com a Internet.
+
+##### Requisitos mínimos de Hardware do Ambiente de Execução (*smartphone*)
+
+* Conexão com a Internet.
+
+# 3. O Programa de Gerenciamento de Configuração
+----------------------------------------------
+### 3.1 Identificação da Configuração
+
+#### 3.1.1 Métodos de Identificação
 
