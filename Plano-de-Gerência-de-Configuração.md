@@ -1,1 +1,0 @@
-# Documento Referente a gerencia de configuração
