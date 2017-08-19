@@ -77,7 +77,7 @@ As atividades da Gerência de Configuração estão definidas no MPS.BR nível F
 
 * Microprocessador celeron 1.4GHz
 * Memória RAM 4GB
-* Espaço livre em disco 16GB
+* Espaço livre em disco 30GB
 * Conexão com a Internet.
 
 ##### Requisitos mínimos de Hardware do Ambiente de Execução (*smartphone*)
