@@ -1,0 +1,23 @@
+=QMS
+==Índice Analítico
+*1. Introdução e Finalidade
+**1.1 Definições, Acrônimos e Abreviações
+**1.2 Referências
+*2. Gerenciamento de Configuração de Software
+**2.1 Organização, Responsabilidades e Interfaces
+**2.2 Ferramentas, Ambiente e Infra-estrutura
+*3. O Programa de Gerenciamento de Configuração
+**3.1 Identificação da Configuração
+***3.1.1 Métodos de Identificação
+***3.1.2 Baselines do Projeto
+***3.1.3 Estrutura do Repositório de Versões
+**3.2 Controle de Configuração e Mudança
+***3.2.1 Processamento e Aprovação de Solicitações de Mudança
+***3.2.2 Comitê de Controle de Mudança (CCB)
+**3.3 Estimativa do Status de Configuração
+***3.3.1 Processo de Armazenamento de Mídia e Liberação do Projeto
+***3.3.2 Relatórios e Auditorias
+*4. Marcos
+*5. Treinamento e Recursos
+
+
