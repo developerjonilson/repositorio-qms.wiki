@@ -11,10 +11,6 @@ Data| Versão| Descrição| Autor|
 20/05/17|1.1| Construção parcial| Jonilson Sousa, Pedro Álisson|
 17/06/17|2.0| Construção e finalização| Jonilson Sousa, Pedro Álisson|
 
-## Índice Analítico
-
-Falta fazer Lembrar
-
 # 1. Introdução
 
 ## 1. 1. Finalidade
@@ -102,7 +98,7 @@ O desenvolvimento está seguindo a abordagem de fases, podendo conter mais de um
 
 Está diferença pode ser definida de acordo com cada projeto, onde será demonstrado com clareza na tabela abaixo.
 
-Vazio | Iniciação | Elaboração | Construção | Transição
+--- | Iniciação | Elaboração | Construção | Transição
 ----------|--------------------------------|-----------------------|--------------|-----------------------------|
 Esforço   | 10%        | 20%        | 60%       |10%
 Programação | 10%      | 20%        | 50%       | 10%       
