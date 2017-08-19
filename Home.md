@@ -20,8 +20,6 @@ Jonilson         | [@jonilsondeveloper](https://github.com/jonilsondeveloper)  |
 José Walison     | [@walisonmartins27](https://github.com/walisonmartins27)    | walisonmartins27@gmail.com
 Pedro Álisson    | [@PedroAlisson](https://github.com/PedroAlisson)            | pedrodevelope@gmail.com
 Carlos Henrique  | [@carlos-henrique28](https://github.com/carlos-henrique28)  | henrique.fac28@gmail.com
-Ermisson Bruno   | [@ermisson](https://github.com/ermisson)                    |brunoluna3@gmail.com
+Ermisson Bruno   | [@ermisson](https://github.com/ermisson)                    | brunoluna3@gmail.com
 José Leilael     |                                                             | 
-Ademir           |                                                             | 
-
-
+Ademir           | [@Ademirmuniz](https://github.com/Ademirmuniz)              | ademirmuniz.fjn@gmail.com
