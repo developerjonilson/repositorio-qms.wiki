@@ -1,2 +1,8 @@
 # Documento Referente a gerencia de configuração
-1.Termo Significado
+
+Termos    | Significados
+--------- | ------
+Arroz     | R$ 10
+Feijão    | R$ 8
+Batata    | R$ 7
+Macarrão  | R$ 8
