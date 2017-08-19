@@ -90,3 +90,29 @@ As atividades da Gerência de Configuração estão definidas no MPS.BR nível F
 
 #### 3.1.1 Métodos de Identificação
 
+Os artefatos criados ao decorrer do projeto, com exceção de código fonte, terão a seguinte nomenclatura como forma de padronização:
+
+`QMS_<TEXTO_LIVRE> - <TIPO_ART>.<EXT>`
+
+|Identificador | Descrição
+|--------------|------------|
+|`**<TEXTO_LIVRE>**` (Não obrigatório) | Texto livre que identifique unicamente o arquivo. Ex.: Reunião 01.
+|`**<TIPO_ART>**`   |Tipo do artefato. Ex: Diagrama de Caso de Uso, etc.
+|`**<EXT>**`        |A extensão do arquivo. Ex.: doc, html, php, etc.  
+
+#### 3.1.2 Baselines do Projeto
+
+Para que seja iniciado o desenvolvimento de uma baseline, é necessário que o gerente de configuração faça uma [Auditoria de Configuração](relatórios-e-auditorias) primeiro e autorize a criação dessa *baseline*, haja vista que o mesmo estará envolvido em todas as etapas do projeto, para garantir o versionamento e gerenciamento de mudanças dessas baselines .
+
+##### Tag
+
+Como forma de padronização definida pela equipe, quando criadas, as baselines conterão todo o repositório Git, incluindo código fonte, diagramas, etc. e serão numeradas com o seguinte formato, a partir do número 0 (zero):
+
+`<major>.<minor>.<patch>.<feedback>`
+
+E serão construídas com as seguintes orientações:
+
+* Indicador de início da primeira release, avança o `<major>`.
+* Adição de novas funcionalidades sem quebrar compatibilidade com versões anteriores, avança o `<minor>`.
+* Correção de bugs e outras alterações, avança `<patch>`.
+* Quantidade de reprovações do cliente para cada release `<feedback>`
