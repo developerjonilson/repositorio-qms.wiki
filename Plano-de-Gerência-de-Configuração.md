@@ -1,0 +1,32 @@
+QMS
+===================
+
+Índice Analítico
+----------------
+
+* 1.[Introdução e Finalidade](#1-introdução-e-finalidade)
+    * 1.1 [Definições, Acrônimos e Abreviações](#11-definições-acrônimos-e-abreviações)
+    * 1.2 [Referências](#12-referências)
+* 2.[Gerenciamento de Configuração de Software](#2-gerenciamento-de-configuração-de-software)
+    * 2.1 [Organização, Responsabilidades e Interfaces](#21-organização-responsabilidades-e-interfaces)
+    * 2.2 [Ferramentas, Ambiente e Infra-estrutura](#22-ferramentas-ambiente-e-infra-estrutura)
+* 3.[O Programa de Gerenciamento de Configuração](#3-o-programa-de-gerenciamento-de-configuração)
+    * 3.1 [Identificação da Configuração](#31-identificação-da-configuração)
+        * 3.1.1 [Métodos de Identificação](#311-métodos-de-identificação)
+        * 3.1.2 [Baselines do Projeto](#312-baselines-do-projeto)
+        * 3.1.3 [Estrutura do Repositório de Versões](#313-estrutura-do-repositório-de-versões)
+    * 3.2 [Controle de Configuração e Mudança](#32-controle-de-configuração-e-mudança)
+        * 3.2.1 [Processamento e Aprovação de Solicitações de Mudança](#321-processamento-e-aprovação-de-solicitações-de-mudança)
+        * 3.2.2 [Comitê de Controle de Mudança (CCB)](#322-comitê-de-controle-de-mudança-ccb)
+    * 3.3 [Estimativa do Status de Configuração](#33-estimativa-do-status-de-configuração)
+        * 3.3.1 [Processo de Armazenamento de Mídia e Liberação do Projeto](#331-processo-de-armazenamento-de-mídia-e-liberação-do-projeto)
+        * 3.3.2 [Relatórios e Auditorias](#332-relatórios-e-auditorias)
+* 4.[Marcos](#4-marcos)
+* 5.[Treinamento e Recursos](#5-treinamento-e-recursos)
+
+
+# 1. Introdução e Finalidade
+--------------------------
+O Plano de Gerência de Configuração do **QMS** apresenta todas as tarefas do Gerenciamento de Configuração e mudanças no projeto, para o controle das mudanças no decorrer das entregas das releases. Nesse documento detalha-se toda a infra-estrutura utilizada nesse projeto.
+
+### 1.1 Definições, Acrônimos e Abreviações
