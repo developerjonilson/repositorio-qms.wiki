@@ -34,5 +34,6 @@
 
 ## Garantia de Qualidade
 * ### Planejamento
+  * [Plano de Garantia da Qualidade](https://github.com/jonilsondeveloper/repositorio-qms/wiki/Plano-de-Garantia-da-Qualidade)
 * ### Procedimentos
 
