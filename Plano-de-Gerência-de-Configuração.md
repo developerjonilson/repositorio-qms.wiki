@@ -116,3 +116,19 @@ E serão construídas com as seguintes orientações:
 * Adição de novas funcionalidades sem quebrar compatibilidade com versões anteriores, avança o `<minor>`.
 * Correção de bugs e outras alterações, avança `<patch>`.
 * Quantidade de reprovações do cliente para cada release `<feedback>`
+
+##### Notas de release
+
+Ao criar uma nova baseline no [GitHub](http://github.com), há opção de colocar notas de release e anexar um diretório fonte. No caso do **QMS**, um diretório ***diretorio-qms*** construído a partir do código fonte do dado baseline pode ser o anexo, e as notas de release deverão ser feitas juntamente com a equipe de **Manutenção de Software** em texto na linguagem *Markdown* no seguinte esqueleto:
+
+```
+### Histórico de mudanças
+
+- *[Novo: (...)]*
+- *[Correção: (...)]*
+- *[Melhoria: (...)]*
+- *[Menor: (...)]*
+```
+
+A ordem das categorias de mudanças devem ser obedecidas conforme texto acima. Caso o **QMS** venha a ser hospedado na Internet, as mesmas notas de release poderão ser usadas ao publicar novas atualizações do sistema futuramente.
+
