@@ -27,6 +27,6 @@ QMS
 
 # 1. Introdução e Finalidade
 --------------------------
-O Plano de Gerência de Configuração do **QMS** apresenta todas as tarefas do Gerenciamento de Configuração e mudanças no projeto, para o controle das mudanças no decorrer das entregas das releases. Nesse documento detalha-se toda a infra-estrutura utilizada nesse projeto.
+O Plano de Gerência de Configuração do **QMS** apresenta todas as tarefas do Gerenciamento de Configuração e mudanças no projeto, para o controle das mudanças no decorrer das entregas das releases. Este documento Abrange toda a infra-estrutura utilizada nesse projeto.
 
 ### 1.1 Definições, Acrônimos e Abreviações
