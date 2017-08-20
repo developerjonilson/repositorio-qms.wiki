@@ -13,9 +13,10 @@ de requisitos e nas especificações suplementares.
 Não se aplica.
 
 ## 2. Posicionamento
+
 ### 2. 1. Descrição do Problema  
 
-  Ajeitar | descrição
+  --- | descrição
 ---------------- | ------------------------------------------------------------| 
 O problema de    | O sistema atual de marcação de consultas que é utilizado é muito rudimentar e possui pouca eficiência na realização das tarefas e esse sistema é utilizado para a marcação de consultas pelo SUS (Sistema Único de Saúde) para centros médicos regionais não beneficiando as consultas realizados nos centros médicos municipais.
 Afeta            | Os funcionários do secretária de saúde do município cujo são responsáveis pela tarefa de marcação de consultas, bem como médicos e atendentes e por fim os pacientes.
@@ -53,7 +54,9 @@ José Leilael      | Qualidade de Software | É o responsável por garantir um p
 
  ### 3. 2. Ambiente do Usuário
 
-O sistema atual utilizado pelo Secretária de Saúde do município de Milagres é um sistema que foi desenvolvido a mais de dez anos e com o foco de ser utilizado para marcação e ou agendamento de consultas médicas para os centros médicos regionais com policlínicas, bem como hospitais, dentre outros. O sistema atual não tem o foco na usabilidade e é muito complexo a sua utilização, e ainda sem uma praticidade com os relatórios, gerando relatórios desorganizados e difíceis de compreender, com elementos desnecessários.
+O sistema atual utilizado pelo Secretária de Saúde do município de Milagres é um sistema que foi desenvolvido a mais de dez anos e com o foco de ser utilizado para marcação e ou agendamento de consultas médicas para os centros médicos regionais com policlínicas, bem como hospitais, dentre outros. 
+
+O sistema atual não tem o foco na usabilidade e é muito complexo a sua utilização, e ainda sem uma praticidade com os relatórios, gerando relatórios desorganizados e difíceis de compreender, com elementos desnecessários.
 
 O sistema atual foi desenvolvido em PHP que ainda é muito utilizada atualmente para criação de diversos sistemas, mas não contém os padrões de usabilidade que são necessários e nem padrões de interfaces e funcionalidades.
 
