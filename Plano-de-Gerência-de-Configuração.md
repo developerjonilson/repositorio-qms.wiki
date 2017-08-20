@@ -132,3 +132,56 @@ Ao criar uma nova baseline no [GitHub](http://github.com), há opção de coloca
 
 A ordem das categorias de mudanças devem ser obedecidas conforme texto acima. Caso o **QMS** venha a ser hospedado na Internet, as mesmas notas de release poderão ser usadas ao publicar novas atualizações do sistema futuramente.
 
+#### 3.1.3 Estrutura do Repositório de Versões
+
+O [GitHub](http://github.com) é uma plataforma de hospedagem de projetos de software que oferece, além de armazenamento de repositórios ***GIT*** e/ou ***SVN***, uma área do repositório específica para documentação online (Portal Wiki) e outra para controlar tarefas e mudanças no projeto (issues). Por questões de versatilidade oferecidas pelo repositório, e por proporcionar as ferramentas que melhor auxiliam no controle do ciclo de vida *RUP* do **QMS** , todos os artefatos de software e o gerenciamento do projeto será feito no GitHub e/ou em ferramentas integradas ao GitHub.
+
+##### Repositório principal
+
+O [repositório do **QMS**](https://github.com/jonilsondeveloper/repositorio-qms), podendo ser controlado pelo sistema de controle de versão [**GIT**](http://git-scm.com) ou **SVN**, deve ter os seguintes artefatos nos respectivos diretórios relacionados abaixo (em ordem alfabética):
+
+|Diretório|Conteúdo                                                        |
+|---------|----------------------------------------------------------------|
+| **.** | • README do repositório
+|***Artefatos*** | • Diretório possuindo todos os documentos referentes a todo o projeto desde o início </br>
+|***Planejamento*** | *Diretório explicativo relacionado as atividades planejadas para desenvolvimento da release.*
+
+##### Repositório de documentação (Wiki)
+
+O [Wiki do **DroidMetronome**](https://github.com/gabrielaimeeg/DroidMetronome/wiki), controlado apenas por [**GIT**](http://git-scm.com) e pelo GitHub de forma online, **não tem** divisão por diretórios, pelo fato de que este repositório tem apenas arquivos de texto na linguagem de marcação *Markdown* (.md) convertidos automaticamente para páginas HTML pelo GitHub para exibição online no navegador de Internet. Como o GitHub cria uma abstração de que é um *website* a documentação do repositório, não é exibido o formato de hierarquia de arquivos e pastas como no repositório principal.
+
+Para estruturação do Wiki, a página principal ([Home](https://github.com/jonilsondeveloper/repositorio-qms/wiki)) e a [barra lateral do Wiki](https://github.com/jonilsondeveloper/repositorio-qms/wiki/_Sidebar) terão a divisão feita por "**Portais**", mas para áreas de conhecimento da Engenharia de Software aplicadas no projeto:
+
+|Iniciação do Projeto|Documentação relacionada ao gerenciamento do projeto|
+|-------------------|----------------------------------------------------|
+|Termo de Abertura do Projeto| • Documento de iniciação do projeto |
+
+|Gerência de Projeto|Documentação relacionada ao gerenciamento do projeto|
+|-------------------|----------------------------------------------------|
+|Planejamento| • Plano de Projeto |
+|Procedimentos| • Relatórios de Monitoramento |
+
+|Engenharia de Requisitos e Arquitetura|Documentação relacionada aos requisitos coletados para iniciação do projeto|
+|-------------------|----------------------------------------------------|
+|Planejamento| • Documentos referentes aos requisitos e arquitetura |
+
+|Gerência de Configuração|Documentação relacionada ao gerenciamento de itens de configuração do projeto|
+|-------------------|----------------------------------------------------|
+|Planejamento| • Plano de Gerência de Configuração e Mudanças |
+|Procedimentos| • Relatórios de Auditorias de Configuração e Verificação dos itens de Mudança |
+
+|Garantia de Qualidade|Documentação relacionada ao controle de qualidade|
+|-------------------|----------------------------------------------------|
+|Planejamento| • Plano de Garantia da Qualidade |
+|Procedimentos| • Relatórios de Verificação e Validação|
+
+### 3.2 Controle de Configuração e Mudança
+
+#### 3.2.1 Processamento e Aprovação de Solicitações de Mudança
+
+O repositório é mantido e controlado em conjunto com os *Mantenedores* do software. A plataforma de ***Issues*** do GitHub será utilizada para o controle das mudanças no software ao decorrer das releases.
+
+Quando alguém cria uma nova *issue* (reporta um *bug*, solicita uma nova funcionalidade), é feita uma análise de viabilidade e riscos. Se a mudança solicitada não é viável, é informada ao autor da solicitação a inviabilidade e é fechada a *issue*; caso contrário, os *Mantenedores* planejam e executam a mudança e o Gerente de Configuração e o de Verificação e Validação monitoram o procedimento. Caso a mudança feita tenha sido um sucesso (revisada), o gerente de configuração prepara mais uma *release* (*baseline*) do software.
+
+
+
