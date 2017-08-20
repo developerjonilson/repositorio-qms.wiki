@@ -148,7 +148,7 @@ O [repositório do **QMS**](https://github.com/jonilsondeveloper/repositorio-qms
 
 ##### Repositório de documentação (Wiki)
 
-O [Wiki do **DroidMetronome**](https://github.com/gabrielaimeeg/DroidMetronome/wiki), controlado apenas por [**GIT**](http://git-scm.com) e pelo GitHub de forma online, **não tem** divisão por diretórios, pelo fato de que este repositório tem apenas arquivos de texto na linguagem de marcação *Markdown* (.md) convertidos automaticamente para páginas HTML pelo GitHub para exibição online no navegador de Internet. Como o GitHub cria uma abstração de que é um *website* a documentação do repositório, não é exibido o formato de hierarquia de arquivos e pastas como no repositório principal.
+O [Wiki do **QMS**](https://github.com/jonilsondeveloper/repositorio-qms/wiki), controlado apenas por [**GIT**](http://git-scm.com) e pelo GitHub de forma online, **não tem** divisão por diretórios, pelo fato de que este repositório tem apenas arquivos de texto na linguagem de marcação *Markdown* (.md) convertidos automaticamente para páginas HTML pelo GitHub para exibição online no navegador de Internet. Como o GitHub cria uma abstração de que é um *website* a documentação do repositório, não é exibido o formato de hierarquia de arquivos e pastas como no repositório principal.
 
 Para estruturação do Wiki, a página principal ([Home](https://github.com/jonilsondeveloper/repositorio-qms/wiki)) e a [barra lateral do Wiki](https://github.com/jonilsondeveloper/repositorio-qms/wiki/_Sidebar) terão a divisão feita por "**Portais**", mas para áreas de conhecimento da Engenharia de Software aplicadas no projeto:
 
