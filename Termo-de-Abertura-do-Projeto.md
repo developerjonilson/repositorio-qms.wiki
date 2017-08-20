@@ -24,7 +24,7 @@ Cujo impacto é   | Administrativo e organização tem em vista essas tarefas ro
 Uma boa solução seria| Desenvolver um novo sistema de gestão de consultas,que seja para a marcação de consultas que serão realizadas no próprio município.
 
 ### 2. 2. Sentença de posição do Produto
-  Ajeitar | descrição
+  --- | Descrição
 ------------------ | ------------------------------------------------------------| 
 Para               | Secretária de Saúde de Milagres, Ceará.
 Quem               | Responsáveis pela marcação e gerenciamento das consultas.
@@ -41,7 +41,7 @@ Serão envolvidos nesse projeto
 
 ### 3. 1. Resumo dos Envolvidos
 
-Nome | Descrição | responsabilidade
+Nome | Descrição | Responsabilidade
 ------------------|----------------------|--------------------
 Jonilson Sousa    | Gestor de Projeto e desenvolvedor| Conduz o planejamento do projeto,coordena as interações com os stakeholders e mantêm a equipe de projeto focada em alcançar os objetivos do projeto. Também é responsável por desenvolver uma parte do sistema, incluindo a construção de seu design de forma que ele atenda a arquitetura e possivelmente a prototipagem da interface de usuário, e então implementar, executar o teste de unidade, e integrar os componentes que são parte da solução.
 Carlos Henrique   | Desenvolvedor| Responsável por desenvolver uma parte do sistema, incluindo a construção de seu design de forma que ele atenda a arquitetura e possivelmente a prototipagem da interface de usuário, e então implementar, executar o teste de unidade, e integrar os componentes que são parte da solução.
