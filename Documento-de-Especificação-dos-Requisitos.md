@@ -1,10 +1,35 @@
+# QMS - Query management System
+
+Autores: Ermisson Bruno, Ademir.
+
+Última atualização: 24/05/2017.
+
+Versão: 2.0
+
+**Histórico de alteração do documento**
+
+Data|Versão|Descrição|Autor|
+--------------|------------------------|-------------------------------|---------------------------------------|
+04/ 04/17 | 1.0 | Inicialização | Ermisson Bruno, Ademir 
+10/05/17 | 1.1 | Requisitos funcionais | Ermisson Bruno, Ademir 
+17/05/17 | 1.2 | Requisitos não funcionais| Ermisson Bruno, Ademir 
+20/05/17 | 2.0 | Finalização | Ermisson Bruno, Ademir 
+
+
 # 1.  Introdução
 
-O documento de requisitos é a especificação oficial de todos os requisitos do sistema para todos os envolvidos no projeto, tais como clientes, usuários finais como também desenvolvedores de software. Tal documento pode e deve ser visto como um contrato entre o gerente de projeto e o cliente pois assim determina e valida a conformidade dos requisitos segundo a que foi determinado pelo cliente e também para a definição do escopo do projeto. Com tudo podemos definir que o documento de requisitos determina formalmente os serviços e funcionalidades que o sistema deve prover, restrições, informações sobre domínio da aplicação.
+O documento de requisitos é a especificação oficial de todos os requisitos do sistema para todos os envolvidos no projeto, tais como clientes, usuários finais como também desenvolvedores de software. 
+
+Tal documento pode e deve ser visto como um contrato entre o gerente de projeto e o cliente pois assim determina e valida a conformidade dos requisitos segundo a que foi determinado pelo cliente e também para a definição do escopo do projeto. 
+
+Com tudo podemos definir que o documento de requisitos determina formalmente os serviços e funcionalidades que o sistema deve prover, restrições, informações sobre domínio da aplicação.
 
 # 2. Descrição do Produto 
 
-O objetivo principal é o desenvolvimento de um plataforma web para o gerenciamento e controle de consultas para a população, automatizar o processo de solicitação e compartilhamento de informações internamente entre os funcionários associados. Podendo ser acessado de qualquer dispositivo que possua acesso à internet O sistema incluirá cadastro do paciente, agendamento de procedimentos e consulta do estado atual do procedimento promovido pela organização (em aberto, finalizada e etc.), além de promover aos pacientes serviços básicos associados a reimpressões e status de boletos e etc. Em relação aos stakeholders que utilizarão o sistema diretamente, o sistema promoverá a possibilidade de gerar relatórios associados aos processos ambulatórios e realizar diversas consultas relacionadas aos pacientes e suas solicitações. Além disso será possível ao mesmo, realizar procedimentos configuracionais como alteração de senhas.
+O objetivo principal é o desenvolvimento de um plataforma web para o gerenciamento e controle de consultas para a população, automatizar o processo de solicitação e compartilhamento de informações internamente entre os funcionários associados. Podendo ser acessado de qualquer dispositivo que possua acesso à internet.
+
+ O sistema incluirá cadastro do paciente, agendamento de procedimentos e consulta do estado atual do procedimento promovido pela organização (em aberto, finalizada e etc.), além de promover aos pacientes serviços básicos associados a reimpressões e status de boletos e etc. 
+Em relação aos stakeholders que utilizarão o sistema diretamente, o sistema promoverá a possibilidade de gerar relatórios associados aos processos ambulatórios e realizar diversas consultas relacionadas aos pacientes e suas solicitações. Além disso será possível ao mesmo, realizar procedimentos configuracionais como alteração de senhas.
 
 # 3. Requisitos Funcionais
  
