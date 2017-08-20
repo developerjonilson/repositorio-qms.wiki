@@ -72,6 +72,9 @@ O seguintes diagramas demonstrarão como será distribuído os casos de uso no s
 
 Figura 1 - Caso de uso completo do sistema:
 
+![Banana](http://cdn.osxdaily.com/wp-content/uploads/2013/07/dancing-banana.gif)
+
+
 Figura 2 - Caso de uso em potencial do Administrador:
 
 Figura 3 - Caso de uso em potencial do Atendente:
