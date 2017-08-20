@@ -16,7 +16,7 @@ Não se aplica.
 
 ### 2. 1. Descrição do Problema  
 
-  --- | descrição
+  --- | Descrição
 ---------------- | ------------------------------------------------------------| 
 O problema de    | O sistema atual de marcação de consultas que é utilizado é muito rudimentar e possui pouca eficiência na realização das tarefas e esse sistema é utilizado para a marcação de consultas pelo SUS (Sistema Único de Saúde) para centros médicos regionais não beneficiando as consultas realizados nos centros médicos municipais.
 Afeta            | Os funcionários do secretária de saúde do município cujo são responsáveis pela tarefa de marcação de consultas, bem como médicos e atendentes e por fim os pacientes.
