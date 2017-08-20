@@ -29,6 +29,7 @@ Com tudo podemos definir que o documento de requisitos determina formalmente os 
 O objetivo principal é o desenvolvimento de um plataforma web para o gerenciamento e controle de consultas para a população, automatizar o processo de solicitação e compartilhamento de informações internamente entre os funcionários associados. Podendo ser acessado de qualquer dispositivo que possua acesso à internet.
 
  O sistema incluirá cadastro do paciente, agendamento de procedimentos e consulta do estado atual do procedimento promovido pela organização (em aberto, finalizada e etc.), além de promover aos pacientes serviços básicos associados a reimpressões e status de boletos e etc. 
+
 Em relação aos stakeholders que utilizarão o sistema diretamente, o sistema promoverá a possibilidade de gerar relatórios associados aos processos ambulatórios e realizar diversas consultas relacionadas aos pacientes e suas solicitações. Além disso será possível ao mesmo, realizar procedimentos configuracionais como alteração de senhas.
 
 # 3. Requisitos Funcionais
