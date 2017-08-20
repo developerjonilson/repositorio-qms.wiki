@@ -72,7 +72,6 @@ O seguintes diagramas demonstrarão como será distribuído os casos de uso no s
 
 Figura 1 - Caso de uso completo do sistema:
 
-![Caso de Uso](https://drive.google.com/drive/folders/0B3-ckYfTBhfWRkJLOHNMQjJwczg?usp=sharing/1.png)
 
 
 Figura 2 - Caso de uso em potencial do Administrador:
@@ -81,22 +80,22 @@ Figura 3 - Caso de uso em potencial do Atendente:
 
 ** Descrições Significativas dos casos de uso: **
 
-** 1. Visão geral  **
+ 1. ** Visão geral  **
 
 Sendo demonstrada a visão completa do sistema contendo as respectivas ligações, onde para realizar as operações será necessário fazer o login.
 
-** 2. Manter Funcionário  **
+ 2. ** Manter Funcionário  **
 
 Foi utilizada a palavra manter no caso de uso onde engloba o CRUD que tem como significado inserir, selecionar, atualizar e deletar. O administrador está interligado com essas ações voltadas ao funcionário sendo assim podendo realizar essas funções.
 
-** 3. Manter Médico  **
+ 3. ** Manter Médico  **
 Foi utilizada a palavra manter no caso de uso onde engloba o CRUD que tem como significado inserir, selecionar, atualizar e deletar ações voltadas ao médico. O administrador está interligado com essas ações voltadas ao médico sendo assim podendo realizar essas funções.
 
-** 4. Manter Cliente  **
+ 4. ** Manter Cliente  **
 
 Foi utilizada a palavra manter no caso de uso onde engloba o CRUD que tem como significado inserir, selecionar, atualizar e deletar ações voltadas ao cliente. O atendente está interligado com essas ações voltadas ao cliente sendo assim podendo realizar essas funções.
 
-** 5. Manter Consulta  **
+ 5. ** Manter Consulta  **
 
 Foi utilizada a palavra manter no caso de uso onde engloba o CRUD que tem como significado inserir, selecionar, atualizar e deletar ações voltadas a consultas de um cliente. O atendente está interligado com essas ações voltadas a consulta de cliente sendo assim podendo realizar essas funções.
 
