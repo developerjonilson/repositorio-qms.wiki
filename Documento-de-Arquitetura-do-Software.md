@@ -72,7 +72,7 @@ O seguintes diagramas demonstrarão como será distribuído os casos de uso no s
 
 Figura 1 - Caso de uso completo do sistema:
 
-![Caso de Uso](https://drive.google.com/drive/folders/0B3-ckYfTBhfWRkJLOHNMQjJwczg/1.png)
+![Caso de Uso](https://drive.google.com/drive/folders/0B3-ckYfTBhfWRkJLOHNMQjJwczg?usp=sharing/1.png)
 
 
 Figura 2 - Caso de uso em potencial do Administrador:
