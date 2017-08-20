@@ -73,29 +73,35 @@ O seguintes diagramas demonstrarão como será distribuído os casos de uso no s
 Figura 1 - Caso de uso completo do sistema:
 
 
+![1](https://user-images.githubusercontent.com/30842155/29491309-3c46e65e-852e-11e7-8f73-c41b36d869ad.png)
 
 Figura 2 - Caso de uso em potencial do Administrador:
 
+![2](https://user-images.githubusercontent.com/30842155/29491285-8ac4ab46-852d-11e7-924d-43eda675b6c2.png)
+
 Figura 3 - Caso de uso em potencial do Atendente:
 
-** Descrições Significativas dos casos de uso: **
+![3](https://user-images.githubusercontent.com/30842155/29491286-8ae66024-852d-11e7-9e8f-8cd1369326fd.png)
 
- 1. ** Visão geral  **
+**Descrições Significativas dos casos de uso:**
+
+ 1. **Visão geral**
 
 Sendo demonstrada a visão completa do sistema contendo as respectivas ligações, onde para realizar as operações será necessário fazer o login.
 
- 2. ** Manter Funcionário  **
+ 2. **Manter Funcionário**
 
 Foi utilizada a palavra manter no caso de uso onde engloba o CRUD que tem como significado inserir, selecionar, atualizar e deletar. O administrador está interligado com essas ações voltadas ao funcionário sendo assim podendo realizar essas funções.
 
- 3. ** Manter Médico  **
+ 3. **Manter Médico**
+
 Foi utilizada a palavra manter no caso de uso onde engloba o CRUD que tem como significado inserir, selecionar, atualizar e deletar ações voltadas ao médico. O administrador está interligado com essas ações voltadas ao médico sendo assim podendo realizar essas funções.
 
- 4. ** Manter Cliente  **
+ 4. **Manter Cliente**
 
 Foi utilizada a palavra manter no caso de uso onde engloba o CRUD que tem como significado inserir, selecionar, atualizar e deletar ações voltadas ao cliente. O atendente está interligado com essas ações voltadas ao cliente sendo assim podendo realizar essas funções.
 
- 5. ** Manter Consulta  **
+ 5. **Manter Consulta**
 
 Foi utilizada a palavra manter no caso de uso onde engloba o CRUD que tem como significado inserir, selecionar, atualizar e deletar ações voltadas a consultas de um cliente. O atendente está interligado com essas ações voltadas a consulta de cliente sendo assim podendo realizar essas funções.
 
@@ -105,33 +111,42 @@ Visões são uma forma simplificada para mostrar os modelos, identificando as pa
 
 Fornecer uma estrutura que permita a compreensão do sistema, a visão lógica de arquitetura e utilizada para entender o fluxo de trabalho, análise e designer. O sistema só possibilita ter uma visão lógica, que mostra através de ilustrações as interligações entre casos de uso, onde abrangem comportamento sobre a arquitetura.
 
+![4](https://user-images.githubusercontent.com/30842155/29491287-8b04d8a6-852d-11e7-9c23-a6d54c2565da.png)
+
 # 6. Visão de Processos
 
 * Diagrama de processo de cadastro de operador:
 
+![5](https://user-images.githubusercontent.com/30842155/29491288-8b1711f6-852d-11e7-969e-66c7ac33beb5.png)
 
 * Diagrama de processo de cadastro de médico:
 
+![6](https://user-images.githubusercontent.com/30842155/29491289-8b1b5e1e-852d-11e7-8443-fb64bc791a44.png)
 
 * Diagrama de processo de cadastro de paciente:
 
+![7](https://user-images.githubusercontent.com/30842155/29491290-8b1fbab8-852d-11e7-95fa-a6eabe73ac70.png)
 
 * Diagrama de processo de marcação de consulta: 
 
+![8](https://user-images.githubusercontent.com/30842155/29491292-8b22d75c-852d-11e7-8e60-f1329bc4e068.png)
 
 # 7. Visão de Desenvolvimento
 
 * Diagrama de Componentes:
 
- 
+![9](https://user-images.githubusercontent.com/30842155/29491291-8b228216-852d-11e7-82d6-93a0a91e9117.png)
+
 * Diagrama de Pacotes:
+
+![10](https://user-images.githubusercontent.com/30842155/29491293-8b23653c-852d-11e7-9f60-58c9c5431d23.png)
 
 # 8. Visão Física
 
 Descrever com clareza a distribuição do sistema e seus respectivos elementos de
 hardware.
 
-
+![11](https://user-images.githubusercontent.com/30842155/29491294-8b32c32e-852d-11e7-8e9b-ec45ec411413.png)
 
 # 9. Tamanho e Desempenho
 
