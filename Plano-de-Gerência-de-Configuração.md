@@ -216,7 +216,7 @@ A auditoria será responsável por verificar se os componentes estão presentes 
 |Verificar Mudanças em Build de Teste |Depois de Resolvidas pelo membro da equipe atribuído (analista, desenvolvedor, testador, redator técnico), as mudanças são colocadas em uma fila de teste designada a um testador e Verificadas em um build de teste do produto.                                   |Testador   |
 |Verificar Mudanças no Build do Release|Depois que a mudança resolvida é Verificada em um build de teste do produto, a Solicitação de Mudança é colocada em uma fila de releases que serão comparados a um build do release do produto, são produzidas notas de release etc, e a solicitação é Fechada.	          |Representante do CCB (Integrador do Sistema)||
 
-4. Marcos
+# 4. Marcos
 ---------
 Os principais marcos do projeto são os de último dia de *sprint*, em que há a criação da *baseline* do repositório de controle de versão e a realização das cerimônias de final de *sprint* do *RUP*. Mais informações no [Plano de Projeto](https://github.com/jonilsondeveloper/repositorio-qms/blob/master/artefatos/3%20-%20Plano%20do%20Projeto%20QMS.docx).
 
@@ -226,7 +226,7 @@ O Plano de Gerência de Configuração é alterado nos seguintes casos:
 
 Quando for necessária a refatoração deste Plano, deve ser criada uma nova *issue* de **solicitação de mudança** no Plano de GCS.
 
-5. Treinamento e Recursos
+# 5. Treinamento e Recursos
 -------------------------
 * No [README do repositório principal](https://github.com/jonilsondeveloper/repositorio-qms) há um guia rápido para utilização do sistema de controle de versão [Git](http://git-scm.com);
 * No site do GitHub há um tutorial iterativo para aprender a usar o [Git](http://git-scm.com) em 15 minutos, criado pelo ***Code School***: [https://try.github.io](https://try.github.io/)
