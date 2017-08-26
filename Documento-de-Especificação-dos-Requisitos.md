@@ -15,8 +15,19 @@ Data|Versão|Descrição|Autor|
 17/05/17 | 1.2 | Requisitos não funcionais| Ermisson Bruno, Ademir 
 20/05/17 | 2.0 | Finalização | Ermisson Bruno, Ademir 
 
+SUMÁRIO
+----------------
 
-# 1.  Introdução
+* 1.[Introdução](#1-introdução)  
+* 2.[Descrição do Produto](#2-descrição-do-produto)
+* 3.[Requisitos Funcionais](#3-requisitos-funcionais)
+* 4.[Requisitos não funcionais](#4-requisitos-não-funcionais )
+* 5.[Glossário](#5-glossário)
+* 6.[Aprovações](#6-aprovações)
+    
+
+
+# 1. Introdução
 
 O documento de requisitos é a especificação oficial de todos os requisitos do sistema para todos os envolvidos no projeto, tais como clientes, usuários finais como também desenvolvedores de software. 
 
@@ -97,3 +108,16 @@ CNS - Cartão Nacional do SUS.
 CRM - Cabe ao Conselho Regional de Medicina.
 
 CRUD - é o acrônimo da expressão do idioma Inglês, Create (Criação), Retrieve (Consulta), Update (Atualização) e Delete (Destruição). Este acrônimo é comumente utilizado definir as quatro operações básicas usadas em Banco de Dados Relacionais. 
+
+## 6. Aprovações
+
+--------------------------------------------                        ------------------------------------
+         Analista de Requisitos                                            Analista de Requisitos
+
+----------------------------------------------------------------------------------------------------------------
+                                           
+                                             Gestor do Projeto
+
+---------------------------------------------------------------------------------------------------------------- 
+
+                                           Cliente ou Responsável
