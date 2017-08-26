@@ -12,32 +12,55 @@ Data | Versão | Descrição | Autor
 27/05/17 | 1.3 | Visão Lógica, de processos, de implementação |  Pedro Álisson, Carlos Henrique, Jonilson Sousa
 17/06/17 | 2.0 | Visão de dados, tamanho e desempenho de qualidade |  Pedro Álisson, Carlos Henrique, Jonilson Sousa
 
+Índice Analítico
+----------------
+
+* 1.[Introdução](#1-introdução)
+    * 1.1 [Finalidade](#11-finalidade)
+    * 1.2 [Escopo](#12-escopo)
+    * 1.3 [Definições, Acrônimos e Abreviações](#13-Definições, Acrônimos e Abreviações)
+    * 1.4 [Referências](#14-Referências)
+    * 1.5 [Visão Geral](#15-Visão Geral)
+* 2.[Representação da Arquitetura](#2-Representação da Arquitetura)
+    
+* 3.[Metas e Restrições da Arquitetura](#3-Metas e Restrições da Arquitetura)
+    
+* 4.[Visão de Casos de Uso](#4-Visão de Casos de Uso)
+  * 4.1[Realizações de Casos de Uso](#41-Realizações de Casos de Uso)
+
+* 5.[Visão Lógica](#5-Visão Lógica)
+* 6.[Visão Lógica](#5-Visão Lógica)
+* 7.[Visão Lógica](#5-Visão Lógica)
+* 8.[Visão Lógica](#5-Visão Lógica)
+* 9.[Visão Lógica](#5-Visão Lógica)
+* 10.[Visão Lógica](#5-Visão Lógica)
+
 # 1. Introdução
 
-## 1. 1. Finalidade
+## 1. 1 Finalidade
 
 Este documento apresenta uma visão geral abrangente da arquitetura do sistema
 e utiliza uma série de visões arquiteturais diferentes para ilustrar os diversos aspectos do
 sistema. Sua intenção é capturar e transmitir as decisões significativas do ponto de vista
 da arquitetura que foram tomadas em relação ao sistema.
 
-## 1. 2. Escopo 
+## 1. 2 Escopo 
 
 Este documento de Arquitetura de Software se aplica ao sistema QMS
 demonstrando as camadas do projeto, incluindo a comunicação e interação entre os
 componentes utilizados.
 
-## 1. 3. Definições, Acrônimos e Abreviações
+## 1. 3 Definições, Acrônimos e Abreviações
 
 Consulte o Glossário do documento QMS – Documento de Requisitos;
 
-## 1. 4. Referências
+## 1. 4 Referências
 
 [1] QMS – Termo de Abertura;
 [2] QMS – Documento de Requisitos;
 [3] QMS – Plano do Projeto;
 
-## 1. 5. Visão Geral
+## 1. 5 Visão Geral
 
 Esse projeto é baseado no padrão MVC, para entender melhor será necessário
 explicar o significado de cada das letras que compõem a sigla, o M representa o Modelo,
@@ -66,7 +89,7 @@ As restrições ficam a cargo da arquitetura onde o mesmo será utilizado e os r
 
 Está visão tem como grande objetivo demonstrar através de diagramas o que o sistema faz em relação ao ponto de vista do usuário, descrevendo as principais funcionalidade e a ligação entre as mesmas. Onde o usuário é identificado através do ator, contendo suas ligações referente a cada funcionalidade, podendo conter restrições de acesso para os integrantes do sistema. Sendo criados e tendo referência no documento de requisitos.
 
-## 4. 1. Realizações de Casos de Uso
+## 4. 1 Realizações de Casos de Uso
 
 O seguintes diagramas demonstrarão como será distribuído os casos de uso no sistema, onde cada ator terá os suas respectivas funcionalidades de acordo com as suas necessidades, onde o administrador não pode acessar as funcionalidade de um usuário (operador) no sistema, pois o administrador tem acesso a recursos e funcionalidade de extrema importância, como também o operador, mas um deve gerenciar o sistema e os usuários, médicos e outro deve realizar as tarefas rotineiras como o cadastro de paciente.
 
