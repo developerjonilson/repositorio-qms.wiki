@@ -71,6 +71,7 @@ As atividades da Gerência de Configuração estão definidas no MPS.BR nível F
 |Editor de Texto                      |[GitHub Wiki](http://github.com)                   |           |
 |Editor de Diagramas                  |[Bizagi Modeler](https://www.bizagi.com/pt/produtos/bpm-suite/modeler)                        |           |
 |Controle de mudanças                 |[GitHub Issues](http://github.com)                 |           |
+|Controle de versões                  |[Google Drive](https://drive.google.com)                 |           |
 |Comunicação                          |[Skype](https://www.skype.com/pt-br/) / [WhatsApp](https://www.whatsapp.com/?l=pt_br)              | 4.3 / 2.17.107      ||
 
 ##### Requisitos mínimos de Hardware do Ambiente de Desenvolvimento
