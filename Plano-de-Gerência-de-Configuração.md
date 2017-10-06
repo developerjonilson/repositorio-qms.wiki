@@ -118,10 +118,6 @@ E serão construídas com as seguintes orientações:
 * Correção de bugs e outras alterações, avança `<patch>`.
 * Quantidade de reprovações do cliente para cada release `<feedback>`
 
-##### Notas de release
-
-Ao criar uma nova baseline no [GitHub](http://github.com), há opção de colocar notas de release e anexar um diretório fonte. No caso do **QMS**, um diretório ***diretorio-qms*** construído a partir do código fonte do dado baseline pode ser o anexo, e as notas de release deverão ser feitas juntamente com a equipe de **Manutenção de Software** em texto na linguagem *Markdown* no seguinte esqueleto:
-
 #### 3.1.3 Estrutura do Repositório de Versões
 
 O [GitHub](http://github.com) é uma plataforma de hospedagem de projetos de software que oferece, além de armazenamento de repositórios ***GIT*** e/ou ***SVN***, uma área do repositório específica para documentação online (Portal Wiki) e outra para controlar tarefas e mudanças no projeto (issues). Por questões de versatilidade oferecidas pelo repositório, e por proporcionar as ferramentas que melhor auxiliam no controle do ciclo de vida *RUP* do **QMS** , todos os artefatos de software e o gerenciamento do projeto será feito no GitHub e/ou em ferramentas integradas ao GitHub.
